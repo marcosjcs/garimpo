@@ -30,7 +30,7 @@ Acha o negócio, gera a prévia, conversa no WhatsApp, rastreia o clique e cobra
 
 O Garimpo é grátis para sempre. O pedágio não custa nada, só faz isso aqui antes de instalar:
 
-- [ ] [Seguir o @mongarde_ no X](https://x.com/mongarde_)
+- [ ] [Seguir o @mongarde no X](https://x.com/mongarde)
 - [ ] [Cadastrar seu projeto no ranking do Mamãe Virei Dev](https://mamaevireidev.com.br)
 - [ ] [Dar uma estrela no Clara Finance](https://github.com/cesaroeduardo/clara-finance?utm_source=mamaevireidev&utm_medium=ranking&utm_campaign=clara-finance&mvd_cid=zVTQdltE9CLQS7Yf), projeto de um amigo
 - [ ] [Visitar o deidegraca.com.br](https://deidegraca.com.br)
@@ -254,7 +254,7 @@ E obrigado a cada pessoa que deu uma estrela. ⭐
 
 ### Comunidade
 
-Entre na [comunidade do X no WhatsApp](https://chat.whatsapp.com/GBKvnYBUEaaBqsJtzibh4r?s=cl&p=i&iam=2) para trocar ideias, tirar dúvidas e receber as novidades primeiro. E não esquece de seguir o [@mongarde_](https://x.com/mongarde_).
+Entre na [comunidade do X no WhatsApp](https://chat.whatsapp.com/GBKvnYBUEaaBqsJtzibh4r?s=cl&p=i&iam=2) para trocar ideias, tirar dúvidas e receber as novidades primeiro. E não esquece de seguir o [@mongarde](https://x.com/mongarde).
 
 ## Bugs e PRs
 
